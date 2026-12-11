@@ -1,0 +1,25 @@
+# Compiled binaries & libraries
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+*.sol
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+
+# Generated report artifacts (rebuildable from JSON/scripts)
+reports/bounds/*.pdf
+reports/bounds/figures/
+reports/bounds/tex_src/
+
+# Temporary working files & caches
+scripts/analysis/
+reports/oracle/current_tours_cache.json
+*.tmp
+.DS_Store
+Thumbs.db

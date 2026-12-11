@@ -32,8 +32,8 @@ REP6_SPECS = [
     ("test_10_tight_budget_n500.in", "tight_budget", ROOT / "tests" / "generated" / "test_10_tight_budget_n500.in"),
     ("test_15_risk_n500.in", "risk", ROOT / "tests" / "generated" / "test_15_risk_n500.in"),
     ("test_20_dense_dag_n500.in", "dense_dag", ROOT / "tests" / "generated" / "test_20_dense_dag_n500.in"),
-    ("stress_04_sparse_n500.in", "sparse_path", ROOT / "scripts" / "analysis" / "stress_tests" / "stress_04_sparse_n500.in"),
-    ("stress_08_heavytail_n500.in", "heavy_tail", ROOT / "scripts" / "analysis" / "stress_tests" / "stress_08_heavytail_n500.in"),
+    ("stress_04_sparse_n500.in", "sparse_path", ROOT / "tests" / "stress" / "stress_04_sparse_n500.in"),
+    ("stress_08_heavytail_n500.in", "heavy_tail", ROOT / "tests" / "stress" / "stress_08_heavytail_n500.in"),
 ]
 
 
@@ -50,9 +50,9 @@ def get_suite_tests(suite: str) -> List[Tuple[str, str, Path]]:
     for m in gen_manifest:
         tests.append((m["file"], m["family"], ROOT / "tests" / "generated" / m["file"]))
 
-    stress_manifest = json.loads((ROOT / "scripts" / "analysis" / "stress_tests" / "manifest.json").read_text(encoding="utf-8"))
+    stress_manifest = json.loads((ROOT / "tests" / "stress" / "manifest.json").read_text(encoding="utf-8"))
     for m in stress_manifest:
-        tests.append((m["file"], m["family"], ROOT / "scripts" / "analysis" / "stress_tests" / m["file"]))
+        tests.append((m["file"], m["family"], ROOT / "tests" / "stress" / m["file"]))
 
     return tests
 

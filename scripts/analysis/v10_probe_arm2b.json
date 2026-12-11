@@ -1,0 +1,228 @@
+{
+  "results": {
+    "v09_base": [
+      {
+        "file": "test_03_gain_n360.in",
+        "family": "gain",
+        "pts": 42.6624888332,
+        "diff": 0.0,
+        "ok": true,
+        "wt": 4.688
+      },
+      {
+        "file": "test_05_gain_n500.in",
+        "family": "gain",
+        "pts": 42.9073904115,
+        "diff": 0.0,
+        "ok": true,
+        "wt": 4.78
+      },
+      {
+        "file": "test_15_risk_n500.in",
+        "family": "risk",
+        "pts": 34.1019845209,
+        "diff": 0.0,
+        "ok": true,
+        "wt": 4.742
+      },
+      {
+        "file": "test_22_mixed_n340.in",
+        "family": "mixed",
+        "pts": 35.4884779025,
+        "diff": 0.0,
+        "ok": true,
+        "wt": 4.763
+      },
+      {
+        "file": "test_08_tight_budget_n350.in",
+        "family": "tight_budget",
+        "pts": 30.7759146657,
+        "diff": 0.0,
+        "ok": true,
+        "wt": 4.699
+      },
+      {
+        "file": "test_19_dense_dag_n430.in",
+        "family": "dense_dag",
+        "pts": 29.3264522248,
+        "diff": 0.0,
+        "ok": true,
+        "wt": 4.781
+      },
+      {
+        "file": "stress_02_sparse_n350.in",
+        "family": "sparse_path",
+        "pts": 36.6651118557,
+        "diff": 0.0,
+        "ok": true,
+        "wt": 4.731
+      },
+      {
+        "file": "stress_08_heavytail_n500.in",
+        "family": "heavy_tail",
+        "pts": 28.9050914819,
+        "diff": 0.0,
+        "ok": true,
+        "wt": 4.781
+      }
+    ],
+    "cwdp_tail_424": [
+      {
+        "file": "test_03_gain_n360.in",
+        "family": "gain",
+        "pts": 42.5069298303,
+        "diff": -0.1555590028999987,
+        "ok": true,
+        "wt": 5.444
+      },
+      {
+        "file": "test_05_gain_n500.in",
+        "family": "gain",
+        "pts": 42.8179979026,
+        "diff": -0.08939250890000494,
+        "ok": true,
+        "wt": 4.782
+      },
+      {
+        "file": "test_15_risk_n500.in",
+        "family": "risk",
+        "pts": 33.9509012557,
+        "diff": -0.15108326519999338,
+        "ok": true,
+        "wt": 4.746
+      },
+      {
+        "file": "test_22_mixed_n340.in",
+        "family": "mixed",
+        "pts": 35.3572393326,
+        "diff": -0.13123856989999894,
+        "ok": true,
+        "wt": 4.786
+      },
+      {
+        "file": "test_08_tight_budget_n350.in",
+        "family": "tight_budget",
+        "pts": 30.6941023856,
+        "diff": -0.08181228009999941,
+        "ok": true,
+        "wt": 4.686
+      },
+      {
+        "file": "test_19_dense_dag_n430.in",
+        "family": "dense_dag",
+        "pts": 29.1926964005,
+        "diff": -0.13375582429999966,
+        "ok": true,
+        "wt": 4.848
+      },
+      {
+        "file": "stress_02_sparse_n350.in",
+        "family": "sparse_path",
+        "pts": 36.7586405714,
+        "diff": 0.09352871570000332,
+        "ok": true,
+        "wt": 4.701
+      },
+      {
+        "file": "stress_08_heavytail_n500.in",
+        "family": "heavy_tail",
+        "pts": 28.9432002964,
+        "diff": 0.038108814499999255,
+        "ok": true,
+        "wt": 4.777
+      }
+    ],
+    "cwdp_head_416": [
+      {
+        "file": "test_03_gain_n360.in",
+        "family": "gain",
+        "pts": 42.490306718,
+        "diff": -0.17218211520000182,
+        "ok": true,
+        "wt": 4.826
+      },
+      {
+        "file": "test_05_gain_n500.in",
+        "family": "gain",
+        "pts": 42.8143560408,
+        "diff": -0.09303437070000342,
+        "ok": true,
+        "wt": 4.784
+      },
+      {
+        "file": "test_15_risk_n500.in",
+        "family": "risk",
+        "pts": 34.0964254405,
+        "diff": -0.00555908039999764,
+        "ok": true,
+        "wt": 4.693
+      },
+      {
+        "file": "test_22_mixed_n340.in",
+        "family": "mixed",
+        "pts": 35.2624054443,
+        "diff": -0.22607245820000088,
+        "ok": true,
+        "wt": 4.759
+      },
+      {
+        "file": "test_08_tight_budget_n350.in",
+        "family": "tight_budget",
+        "pts": 30.7601497759,
+        "diff": -0.015764889799999793,
+        "ok": true,
+        "wt": 4.745
+      },
+      {
+        "file": "test_19_dense_dag_n430.in",
+        "family": "dense_dag",
+        "pts": 29.3322273347,
+        "diff": 0.005775109900000075,
+        "ok": true,
+        "wt": 4.831
+      },
+      {
+        "file": "stress_02_sparse_n350.in",
+        "family": "sparse_path",
+        "pts": 36.7311630448,
+        "diff": 0.0660511891000013,
+        "ok": true,
+        "wt": 4.706
+      },
+      {
+        "file": "stress_08_heavytail_n500.in",
+        "family": "heavy_tail",
+        "pts": 29.0166753674,
+        "diff": 0.11158388549999998,
+        "ok": true,
+        "wt": 4.747
+      }
+    ]
+  },
+  "summary": {
+    "v09_base": {
+      "sum": 280.8329118962,
+      "diff_sum": 0.0,
+      "W": 0,
+      "T": 8,
+      "L": 0,
+      "all_ok": true
+    },
+    "cwdp_tail_424": {
+      "sum": 280.2217079751,
+      "diff_sum": -0.6112039210999924,
+      "W": 2,
+      "T": 0,
+      "L": 6,
+      "all_ok": true
+    },
+    "cwdp_head_416": {
+      "sum": 280.5037091664,
+      "diff_sum": -0.3292027298000022,
+      "W": 3,
+      "T": 0,
+      "L": 5,
+      "all_ok": true
+    }
+  }
+}

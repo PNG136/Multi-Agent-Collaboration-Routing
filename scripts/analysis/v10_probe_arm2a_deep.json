@@ -1,0 +1,638 @@
+{
+  "rows": [
+    {
+      "file": "test_03_gain_n360.in",
+      "family": "gain",
+      "cfgs": {
+        "Q45_L4_K13": {
+          "M": 178,
+          "imps": 2,
+          "dpts": 0.014815,
+          "dpts_pol": 0.016667,
+          "ms": 49.6,
+          "valid": true
+        },
+        "Q55_L4_K13": {
+          "M": 207,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 29.3,
+          "valid": true
+        },
+        "Q65_L3_K13": {
+          "M": 241,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 36.4,
+          "valid": true
+        },
+        "Q45_L4_K13_SL4": {
+          "M": 178,
+          "imps": 2,
+          "dpts": 0.014815,
+          "dpts_pol": 0.016667,
+          "ms": 45.1,
+          "valid": true
+        },
+        "Q45_L4_K13_CA": {
+          "M": 177,
+          "imps": 1,
+          "dpts": 0.001333,
+          "dpts_pol": 0.001333,
+          "ms": 46.1,
+          "valid": true
+        },
+        "Q35_L6_K13_CA": {
+          "M": 138,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 13.8,
+          "valid": true
+        },
+        "CASC_35_55_K13": {
+          "M": 231,
+          "imps": 2,
+          "dpts": 0.014815,
+          "dpts_pol": 0.016667,
+          "ms": 87.2,
+          "valid": true
+        },
+        "CASC_35_55_CA": {
+          "M": 231,
+          "imps": 1,
+          "dpts": 0.001333,
+          "dpts_pol": 0.001333,
+          "ms": 89.7,
+          "valid": true
+        }
+      }
+    },
+    {
+      "file": "test_05_gain_n500.in",
+      "family": "gain",
+      "cfgs": {
+        "Q45_L4_K13": {
+          "M": 255,
+          "imps": 1,
+          "dpts": 0.010004,
+          "dpts_pol": 0.010004,
+          "ms": 70.9,
+          "valid": true
+        },
+        "Q55_L4_K13": {
+          "M": 290,
+          "imps": 1,
+          "dpts": 0.010004,
+          "dpts_pol": 0.010004,
+          "ms": 86.9,
+          "valid": true
+        },
+        "Q65_L3_K13": {
+          "M": 343,
+          "imps": 2,
+          "dpts": 0.010004,
+          "dpts_pol": 0.010004,
+          "ms": 106.5,
+          "valid": true
+        },
+        "Q45_L4_K13_SL4": {
+          "M": 255,
+          "imps": 1,
+          "dpts": 0.010004,
+          "dpts_pol": 0.010004,
+          "ms": 70.2,
+          "valid": true
+        },
+        "Q45_L4_K13_CA": {
+          "M": 254,
+          "imps": 1,
+          "dpts": 0.010004,
+          "dpts_pol": 0.010004,
+          "ms": 74.7,
+          "valid": true
+        },
+        "Q35_L6_K13_CA": {
+          "M": 195,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 25.0,
+          "valid": true
+        },
+        "CASC_35_55_K13": {
+          "M": 324,
+          "imps": 1,
+          "dpts": 0.010004,
+          "dpts_pol": 0.010004,
+          "ms": 144.2,
+          "valid": true
+        },
+        "CASC_35_55_CA": {
+          "M": 323,
+          "imps": 1,
+          "dpts": 0.010004,
+          "dpts_pol": 0.010004,
+          "ms": 142.4,
+          "valid": true
+        }
+      }
+    },
+    {
+      "file": "test_15_risk_n500.in",
+      "family": "risk",
+      "cfgs": {
+        "Q45_L4_K13": {
+          "M": 250,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 33.2,
+          "valid": true
+        },
+        "Q55_L4_K13": {
+          "M": 288,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 41.4,
+          "valid": true
+        },
+        "Q65_L3_K13": {
+          "M": 342,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 53.8,
+          "valid": true
+        },
+        "Q45_L4_K13_SL4": {
+          "M": 250,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 32.0,
+          "valid": true
+        },
+        "Q45_L4_K13_CA": {
+          "M": 250,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 33.6,
+          "valid": true
+        },
+        "Q35_L6_K13_CA": {
+          "M": 187,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 20.7,
+          "valid": true
+        },
+        "CASC_35_55_K13": {
+          "M": 323,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 95.6,
+          "valid": true
+        },
+        "CASC_35_55_CA": {
+          "M": 322,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 95.2,
+          "valid": true
+        }
+      }
+    },
+    {
+      "file": "test_22_mixed_n340.in",
+      "family": "mixed",
+      "cfgs": {
+        "Q45_L4_K13": {
+          "M": 173,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 12.7,
+          "valid": true
+        },
+        "Q55_L4_K13": {
+          "M": 197,
+          "imps": 1,
+          "dpts": 0.013208,
+          "dpts_pol": 0.013208,
+          "ms": 34.8,
+          "valid": true
+        },
+        "Q65_L3_K13": {
+          "M": 234,
+          "imps": 1,
+          "dpts": 0.013208,
+          "dpts_pol": 0.013208,
+          "ms": 46.6,
+          "valid": true
+        },
+        "Q45_L4_K13_SL4": {
+          "M": 174,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 13.9,
+          "valid": true
+        },
+        "Q45_L4_K13_CA": {
+          "M": 173,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 12.3,
+          "valid": true
+        },
+        "Q35_L6_K13_CA": {
+          "M": 133,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 7.1,
+          "valid": true
+        },
+        "CASC_35_55_K13": {
+          "M": 220,
+          "imps": 1,
+          "dpts": 0.013208,
+          "dpts_pol": 0.013208,
+          "ms": 56.3,
+          "valid": true
+        },
+        "CASC_35_55_CA": {
+          "M": 219,
+          "imps": 1,
+          "dpts": 0.013208,
+          "dpts_pol": 0.013208,
+          "ms": 57.8,
+          "valid": true
+        }
+      }
+    },
+    {
+      "file": "test_08_tight_budget_n350.in",
+      "family": "tight_budget",
+      "cfgs": {
+        "Q45_L4_K13": {
+          "M": 176,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 26.9,
+          "valid": true
+        },
+        "Q55_L4_K13": {
+          "M": 201,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 29.8,
+          "valid": true
+        },
+        "Q65_L3_K13": {
+          "M": 238,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 38.8,
+          "valid": true
+        },
+        "Q45_L4_K13_SL4": {
+          "M": 177,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 24.9,
+          "valid": true
+        },
+        "Q45_L4_K13_CA": {
+          "M": 176,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 23.5,
+          "valid": true
+        },
+        "Q35_L6_K13_CA": {
+          "M": 135,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 15.9,
+          "valid": true
+        },
+        "CASC_35_55_K13": {
+          "M": 225,
+          "imps": 1,
+          "dpts": 0.000494,
+          "dpts_pol": 0.000494,
+          "ms": 94.9,
+          "valid": true
+        },
+        "CASC_35_55_CA": {
+          "M": 225,
+          "imps": 1,
+          "dpts": 0.000494,
+          "dpts_pol": 0.000494,
+          "ms": 75.9,
+          "valid": true
+        }
+      }
+    },
+    {
+      "file": "test_19_dense_dag_n430.in",
+      "family": "dense_dag",
+      "cfgs": {
+        "Q45_L4_K13": {
+          "M": 215,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 5.8,
+          "valid": true
+        },
+        "Q55_L4_K13": {
+          "M": 244,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 6.6,
+          "valid": true
+        },
+        "Q65_L3_K13": {
+          "M": 292,
+          "imps": 1,
+          "dpts": 0.006034,
+          "dpts_pol": 0.013938,
+          "ms": 16.7,
+          "valid": true
+        },
+        "Q45_L4_K13_SL4": {
+          "M": 229,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 6.0,
+          "valid": true
+        },
+        "Q45_L4_K13_CA": {
+          "M": 214,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 5.7,
+          "valid": true
+        },
+        "Q35_L6_K13_CA": {
+          "M": 166,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 5.2,
+          "valid": true
+        },
+        "CASC_35_55_K13": {
+          "M": 277,
+          "imps": 1,
+          "dpts": 0.006034,
+          "dpts_pol": 0.013938,
+          "ms": 25.3,
+          "valid": true
+        },
+        "CASC_35_55_CA": {
+          "M": 277,
+          "imps": 1,
+          "dpts": 0.006034,
+          "dpts_pol": 0.013938,
+          "ms": 24.7,
+          "valid": true
+        }
+      }
+    },
+    {
+      "file": "stress_02_sparse_n350.in",
+      "family": "sparse_path",
+      "cfgs": {
+        "Q45_L4_K13": {
+          "M": 172,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 10.5,
+          "valid": true
+        },
+        "Q55_L4_K13": {
+          "M": 198,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 13.8,
+          "valid": true
+        },
+        "Q65_L3_K13": {
+          "M": 235,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 20.7,
+          "valid": true
+        },
+        "Q45_L4_K13_SL4": {
+          "M": 172,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 11.4,
+          "valid": true
+        },
+        "Q45_L4_K13_CA": {
+          "M": 172,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 11.0,
+          "valid": true
+        },
+        "Q35_L6_K13_CA": {
+          "M": 133,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 6.0,
+          "valid": true
+        },
+        "CASC_35_55_K13": {
+          "M": 222,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 33.4,
+          "valid": true
+        },
+        "CASC_35_55_CA": {
+          "M": 222,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 35.3,
+          "valid": true
+        }
+      }
+    },
+    {
+      "file": "stress_08_heavytail_n500.in",
+      "family": "heavy_tail",
+      "cfgs": {
+        "Q45_L4_K13": {
+          "M": 253,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 17.0,
+          "valid": true
+        },
+        "Q55_L4_K13": {
+          "M": 286,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 22.9,
+          "valid": true
+        },
+        "Q65_L3_K13": {
+          "M": 342,
+          "imps": 2,
+          "dpts": 0.002045,
+          "dpts_pol": 0.002045,
+          "ms": 64.6,
+          "valid": true
+        },
+        "Q45_L4_K13_SL4": {
+          "M": 253,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 17.6,
+          "valid": true
+        },
+        "Q45_L4_K13_CA": {
+          "M": 253,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 16.4,
+          "valid": true
+        },
+        "Q35_L6_K13_CA": {
+          "M": 193,
+          "imps": 0,
+          "dpts": 0.0,
+          "dpts_pol": 0.0,
+          "ms": 10.1,
+          "valid": true
+        },
+        "CASC_35_55_K13": {
+          "M": 322,
+          "imps": 2,
+          "dpts": 0.002045,
+          "dpts_pol": 0.002045,
+          "ms": 78.1,
+          "valid": true
+        },
+        "CASC_35_55_CA": {
+          "M": 323,
+          "imps": 2,
+          "dpts": 0.002045,
+          "dpts_pol": 0.002045,
+          "ms": 77.9,
+          "valid": true
+        }
+      }
+    }
+  ],
+  "summary": {
+    "Q45_L4_K13": {
+      "dpts": 0.024819,
+      "dpts_pol": 0.026671,
+      "imps": 3,
+      "wins": 2,
+      "ms": 226.6,
+      "M": 1672,
+      "all_valid": true
+    },
+    "Q55_L4_K13": {
+      "dpts": 0.023212,
+      "dpts_pol": 0.023212,
+      "imps": 2,
+      "wins": 2,
+      "ms": 265.5,
+      "M": 1911,
+      "all_valid": true
+    },
+    "Q65_L3_K13": {
+      "dpts": 0.031291,
+      "dpts_pol": 0.039195,
+      "imps": 6,
+      "wins": 4,
+      "ms": 384.0999999999999,
+      "M": 2267,
+      "all_valid": true
+    },
+    "Q45_L4_K13_SL4": {
+      "dpts": 0.024819,
+      "dpts_pol": 0.026671,
+      "imps": 3,
+      "wins": 2,
+      "ms": 221.10000000000002,
+      "M": 1688,
+      "all_valid": true
+    },
+    "Q45_L4_K13_CA": {
+      "dpts": 0.011337,
+      "dpts_pol": 0.011337,
+      "imps": 2,
+      "wins": 2,
+      "ms": 223.3,
+      "M": 1669,
+      "all_valid": true
+    },
+    "Q35_L6_K13_CA": {
+      "dpts": 0.0,
+      "dpts_pol": 0.0,
+      "imps": 0,
+      "wins": 0,
+      "ms": 103.8,
+      "M": 1280,
+      "all_valid": true
+    },
+    "CASC_35_55_K13": {
+      "dpts": 0.046599999999999996,
+      "dpts_pol": 0.056355999999999996,
+      "imps": 8,
+      "wins": 6,
+      "ms": 615.0000000000001,
+      "M": 2144,
+      "all_valid": true
+    },
+    "CASC_35_55_CA": {
+      "dpts": 0.033118,
+      "dpts_pol": 0.041021999999999996,
+      "imps": 7,
+      "wins": 6,
+      "ms": 598.9,
+      "M": 2142,
+      "all_valid": true
+    }
+  }
+}

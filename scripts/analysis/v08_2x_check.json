@@ -1,0 +1,362 @@
+{
+  "b2a_1x": [
+    {
+      "file": "test_18_dense_dag_n350.in",
+      "family": "dense_dag",
+      "points": 30.5941041112,
+      "bks": 30.784039517,
+      "vs_bks": -0.1899354058,
+      "peak_ws_mb": 10.03,
+      "stats": {
+        "iters": 34256896,
+        "mips": 7.94,
+        "beam_pts": 30.3982,
+        "beam_ms": 203.7,
+        "xwins": 0,
+        "xgain": 0.0
+      }
+    },
+    {
+      "file": "test_20_dense_dag_n500.in",
+      "family": "dense_dag",
+      "points": 29.6002310485,
+      "bks": 29.8654788634,
+      "vs_bks": -0.2652478149000004,
+      "peak_ws_mb": 13.32,
+      "stats": {
+        "iters": 28989440,
+        "mips": 6.87,
+        "beam_pts": 29.1712,
+        "beam_ms": 239.5,
+        "xwins": 0,
+        "xgain": 0.0
+      }
+    },
+    {
+      "file": "test_09_tight_budget_n410.in",
+      "family": "tight_budget",
+      "points": 28.1702112675,
+      "bks": 28.2576727994,
+      "vs_bks": -0.08746153190000072,
+      "peak_ws_mb": 11.19,
+      "stats": {
+        "iters": 33783808,
+        "mips": 7.81,
+        "beam_pts": 27.9782,
+        "beam_ms": 218.9,
+        "xwins": 0,
+        "xgain": 0.0
+      }
+    },
+    {
+      "file": "test_23_mixed_n410.in",
+      "family": "mixed",
+      "points": 28.3743927719,
+      "bks": 28.597979873,
+      "vs_bks": -0.22358710110000146,
+      "peak_ws_mb": 11.19,
+      "stats": {
+        "iters": 33249280,
+        "mips": 7.68,
+        "beam_pts": 28.092,
+        "beam_ms": 210.5,
+        "xwins": 0,
+        "xgain": 0.0
+      }
+    },
+    {
+      "file": "stress_06_heavytail_n380.in",
+      "family": "heavy_tail",
+      "points": 28.2761063493,
+      "bks": 28.3886527154,
+      "vs_bks": -0.11254636609999835,
+      "peak_ws_mb": 10.65,
+      "stats": {
+        "iters": 49872896,
+        "mips": 11.56,
+        "beam_pts": 27.4459,
+        "beam_ms": 222.4,
+        "xwins": 0,
+        "xgain": 0.0
+      }
+    },
+    {
+      "file": "stress_07_heavytail_n450.in",
+      "family": "heavy_tail",
+      "points": 24.8472655134,
+      "bks": 24.9428224966,
+      "vs_bks": -0.09555698320000161,
+      "peak_ws_mb": 12.02,
+      "stats": {
+        "iters": 47165440,
+        "mips": 11.06,
+        "beam_pts": 24.2979,
+        "beam_ms": 229.7,
+        "xwins": 0,
+        "xgain": 0.0
+      }
+    }
+  ],
+  "b2a_2x": [
+    {
+      "file": "test_18_dense_dag_n350.in",
+      "family": "dense_dag",
+      "points": 30.568995361,
+      "bks": 30.784039517,
+      "vs_bks": -0.21504415600000115,
+      "peak_ws_mb": 10.09,
+      "stats": {
+        "iters": 52267008,
+        "mips": 11.95,
+        "beam_pts": 30.3784,
+        "beam_ms": 204.9,
+        "xwins": 2,
+        "xgain": 0.00371
+      }
+    },
+    {
+      "file": "test_20_dense_dag_n500.in",
+      "family": "dense_dag",
+      "points": 29.6678017132,
+      "bks": 29.8654788634,
+      "vs_bks": -0.19767715020000054,
+      "peak_ws_mb": 13.22,
+      "stats": {
+        "iters": 45756416,
+        "mips": 10.73,
+        "beam_pts": 29.1712,
+        "beam_ms": 233.3,
+        "xwins": 0,
+        "xgain": 0.0
+      }
+    },
+    {
+      "file": "test_09_tight_budget_n410.in",
+      "family": "tight_budget",
+      "points": 28.1207283929,
+      "bks": 28.2576727994,
+      "vs_bks": -0.13694440650000317,
+      "peak_ws_mb": 11.18,
+      "stats": {
+        "iters": 50604032,
+        "mips": 11.73,
+        "beam_pts": 27.9909,
+        "beam_ms": 208.9,
+        "xwins": 2,
+        "xgain": 0.01306
+      }
+    },
+    {
+      "file": "test_23_mixed_n410.in",
+      "family": "mixed",
+      "points": 28.4611122736,
+      "bks": 28.597979873,
+      "vs_bks": -0.1368675993999986,
+      "peak_ws_mb": 11.16,
+      "stats": {
+        "iters": 48805888,
+        "mips": 11.32,
+        "beam_pts": 28.0867,
+        "beam_ms": 220.4,
+        "xwins": 2,
+        "xgain": 0.02152
+      }
+    },
+    {
+      "file": "stress_06_heavytail_n380.in",
+      "family": "heavy_tail",
+      "points": 28.3062076738,
+      "bks": 28.3886527154,
+      "vs_bks": -0.08244504159999977,
+      "peak_ws_mb": 10.65,
+      "stats": {
+        "iters": 54437888,
+        "mips": 12.72,
+        "beam_pts": 27.5412,
+        "beam_ms": 211.2,
+        "xwins": 0,
+        "xgain": 0.0
+      }
+    },
+    {
+      "file": "stress_07_heavytail_n450.in",
+      "family": "heavy_tail",
+      "points": 24.9020412475,
+      "bks": 24.9428224966,
+      "vs_bks": -0.04078124910000014,
+      "peak_ws_mb": 12.05,
+      "stats": {
+        "iters": 53131264,
+        "mips": 12.32,
+        "beam_pts": 24.4446,
+        "beam_ms": 214.0,
+        "xwins": 2,
+        "xgain": 0.02332
+      }
+    }
+  ],
+  "t4_96": {
+    "file": "test_04_gain_n440.in",
+    "family": "gain",
+    "points": 43.758307744,
+    "bks": 44.0018215952,
+    "vs_bks": -0.24351385119999946,
+    "peak_ws_mb": 11.7,
+    "stats": {
+      "iters": 52097024,
+      "mips": 12.08,
+      "beam_pts": 42.9975,
+      "beam_ms": 100.5,
+      "xwins": 0,
+      "xgain": 0.0
+    }
+  },
+  "t4_384": {
+    "file": "test_04_gain_n440.in",
+    "family": "gain",
+    "points": 43.7069370843,
+    "bks": 44.0018215952,
+    "vs_bks": -0.29488451089999757,
+    "peak_ws_mb": 12.47,
+    "stats": {
+      "iters": 49438720,
+      "mips": 11.68,
+      "beam_pts": 42.6088,
+      "beam_ms": 215.6,
+      "xwins": 0,
+      "xgain": 0.0
+    }
+  },
+  "sp_1x": [
+    {
+      "file": "stress_01_sparse_n260.in",
+      "family": "sparse_path",
+      "points": 39.7900464083,
+      "bks": 39.7963629834,
+      "vs_bks": -0.006316575100001387,
+      "peak_ws_mb": 8.88,
+      "stats": {
+        "iters": 51128320,
+        "mips": 11.77,
+        "beam_pts": 35.8365,
+        "beam_ms": 195.2,
+        "xwins": 0,
+        "xgain": 0.0
+      }
+    },
+    {
+      "file": "stress_02_sparse_n350.in",
+      "family": "sparse_path",
+      "points": 36.7626831002,
+      "bks": 36.860436064,
+      "vs_bks": -0.09775296379999787,
+      "peak_ws_mb": 10.6,
+      "stats": {
+        "iters": 48283648,
+        "mips": 11.24,
+        "beam_pts": 32.3974,
+        "beam_ms": 201.4,
+        "xwins": 0,
+        "xgain": 0.0
+      }
+    },
+    {
+      "file": "stress_03_sparse_n440.in",
+      "family": "sparse_path",
+      "points": 36.1624668243,
+      "bks": 36.2214247382,
+      "vs_bks": -0.05895791390000227,
+      "peak_ws_mb": 12.27,
+      "stats": {
+        "iters": 47884288,
+        "mips": 11.18,
+        "beam_pts": 31.0035,
+        "beam_ms": 212.6,
+        "xwins": 0,
+        "xgain": 0.0
+      }
+    },
+    {
+      "file": "stress_04_sparse_n500.in",
+      "family": "sparse_path",
+      "points": 37.9015630764,
+      "bks": 38.0361282386,
+      "vs_bks": -0.1345651621999977,
+      "peak_ws_mb": 14.41,
+      "stats": {
+        "iters": 43304960,
+        "mips": 10.23,
+        "beam_pts": 33.1614,
+        "beam_ms": 225.9,
+        "xwins": 0,
+        "xgain": 0.0
+      }
+    }
+  ],
+  "sp_3x": [
+    {
+      "file": "stress_01_sparse_n260.in",
+      "family": "sparse_path",
+      "points": 39.7912713186,
+      "bks": 39.7963629834,
+      "vs_bks": -0.005091664799998341,
+      "peak_ws_mb": 8.89,
+      "stats": {
+        "iters": 50851840,
+        "mips": 11.71,
+        "beam_pts": 35.8752,
+        "beam_ms": 198.5,
+        "xwins": 0,
+        "xgain": 0.0
+      }
+    },
+    {
+      "file": "stress_02_sparse_n350.in",
+      "family": "sparse_path",
+      "points": 36.7738150422,
+      "bks": 36.860436064,
+      "vs_bks": -0.0866210217999992,
+      "peak_ws_mb": 10.64,
+      "stats": {
+        "iters": 45373440,
+        "mips": 10.6,
+        "beam_pts": 31.9032,
+        "beam_ms": 208.2,
+        "xwins": 5,
+        "xgain": 0.04041
+      }
+    },
+    {
+      "file": "stress_03_sparse_n440.in",
+      "family": "sparse_path",
+      "points": 36.193184352,
+      "bks": 36.2214247382,
+      "vs_bks": -0.028240386199996692,
+      "peak_ws_mb": 12.24,
+      "stats": {
+        "iters": 44251136,
+        "mips": 10.34,
+        "beam_pts": 31.3169,
+        "beam_ms": 211.0,
+        "xwins": 12,
+        "xgain": 0.01031
+      }
+    },
+    {
+      "file": "stress_04_sparse_n500.in",
+      "family": "sparse_path",
+      "points": 37.8094646051,
+      "bks": 38.0361282386,
+      "vs_bks": -0.22666363350000296,
+      "peak_ws_mb": 14.36,
+      "stats": {
+        "iters": 39895040,
+        "mips": 9.6,
+        "beam_pts": 32.8261,
+        "beam_ms": 231.9,
+        "xwins": 2,
+        "xgain": 0.00589
+      }
+    }
+  ]
+}

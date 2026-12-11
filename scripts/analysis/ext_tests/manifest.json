@@ -1,0 +1,82 @@
+[
+  {
+    "name": "ext_01_atsp_loose_n500",
+    "file": "ext_01_atsp_loose_n500.in",
+    "path": "scripts/analysis/ext_tests/ext_01_atsp_loose_n500.in",
+    "N": 500,
+    "M": 0,
+    "rho_B": 0.33299999999999474,
+    "B": 17350312074727,
+    "planted_pts": 28.3132383907
+  },
+  {
+    "name": "ext_02_sym_metric_n500",
+    "file": "ext_02_sym_metric_n500.in",
+    "path": "scripts/analysis/ext_tests/ext_02_sym_metric_n500.in",
+    "N": 500,
+    "M": 0,
+    "rho_B": 0.555999999999999,
+    "B": 12780083663527,
+    "planted_pts": 23.8412062181
+  },
+  {
+    "name": "ext_03_sym_dag_n450",
+    "file": "ext_03_sym_dag_n450.in",
+    "path": "scripts/analysis/ext_tests/ext_03_sym_dag_n450.in",
+    "N": 450,
+    "M": 200,
+    "rho_B": 0.7199999999999593,
+    "B": 6886134502049,
+    "planted_pts": 20.7520946252
+  },
+  {
+    "name": "ext_04_anti_smith_n500",
+    "file": "ext_04_anti_smith_n500.in",
+    "path": "scripts/analysis/ext_tests/ext_04_anti_smith_n500.in",
+    "N": 500,
+    "M": 0,
+    "rho_B": 0.8,
+    "B": 8650083143005,
+    "planted_pts": 19.1566958549
+  },
+  {
+    "name": "ext_05_sparse_loose_n500",
+    "file": "ext_05_sparse_loose_n500.in",
+    "path": "scripts/analysis/ext_tests/ext_05_sparse_loose_n500.in",
+    "N": 500,
+    "M": 0,
+    "rho_B": 0.7000000000000209,
+    "B": 9553754838524,
+    "planted_pts": 15.7053181326
+  },
+  {
+    "name": "ext_06_zero_O_n500",
+    "file": "ext_06_zero_O_n500.in",
+    "path": "scripts/analysis/ext_tests/ext_06_zero_O_n500.in",
+    "N": 500,
+    "M": 300,
+    "rho_B": 0.850000000004085,
+    "B": 73437825682,
+    "planted_pts": 21.342107751
+  },
+  {
+    "name": "ext_07_bottleneck_dag_n500",
+    "file": "ext_07_bottleneck_dag_n500.in",
+    "path": "scripts/analysis/ext_tests/ext_07_bottleneck_dag_n500.in",
+    "N": 500,
+    "M": 1200,
+    "rho_B": 0.8999999999999462,
+    "B": 7438848407426,
+    "planted_pts": 21.5220462357
+  },
+  {
+    "name": "ext_08_cliff_risk_n500",
+    "file": "ext_08_cliff_risk_n500.in",
+    "path": "scripts/analysis/ext_tests/ext_08_cliff_risk_n500.in",
+    "N": 500,
+    "M": 0,
+    "rho_B": 0.6499999999999806,
+    "B": 10284953076668,
+    "planted_pts": 18.3948191319
+  }
+]

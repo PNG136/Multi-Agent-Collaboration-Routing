@@ -1,0 +1,307 @@
+{
+  "sizes": {
+    "v09": 57560,
+    "weak1_cool3": 57800,
+    "with_sep_cwdp": 64915
+  },
+  "results": {
+    "v09_base": [
+      {
+        "file": "test_03_gain_n360.in",
+        "family": "gain",
+        "pts": 42.4913102074,
+        "diff": 0.0,
+        "ok": true,
+        "wt": 4.736
+      },
+      {
+        "file": "test_05_gain_n500.in",
+        "family": "gain",
+        "pts": 42.9349498496,
+        "diff": 0.0,
+        "ok": true,
+        "wt": 4.775
+      },
+      {
+        "file": "test_15_risk_n500.in",
+        "family": "risk",
+        "pts": 34.2258474571,
+        "diff": 0.0,
+        "ok": true,
+        "wt": 4.788
+      },
+      {
+        "file": "test_22_mixed_n340.in",
+        "family": "mixed",
+        "pts": 35.4429097481,
+        "diff": 0.0,
+        "ok": true,
+        "wt": 4.655
+      },
+      {
+        "file": "test_08_tight_budget_n350.in",
+        "family": "tight_budget",
+        "pts": 30.7807291013,
+        "diff": 0.0,
+        "ok": true,
+        "wt": 4.667
+      },
+      {
+        "file": "test_19_dense_dag_n430.in",
+        "family": "dense_dag",
+        "pts": 29.3325552925,
+        "diff": 0.0,
+        "ok": true,
+        "wt": 4.633
+      },
+      {
+        "file": "stress_02_sparse_n350.in",
+        "family": "sparse_path",
+        "pts": 36.7487935222,
+        "diff": 0.0,
+        "ok": true,
+        "wt": 4.689
+      },
+      {
+        "file": "stress_08_heavytail_n500.in",
+        "family": "heavy_tail",
+        "pts": 28.9880678643,
+        "diff": 0.0,
+        "ok": true,
+        "wt": 4.725
+      }
+    ],
+    "post_cwdp": [
+      {
+        "file": "test_03_gain_n360.in",
+        "family": "gain",
+        "pts": 42.4663833851,
+        "diff": -0.024926822299995877,
+        "ok": true,
+        "wt": 5.467
+      },
+      {
+        "file": "test_05_gain_n500.in",
+        "family": "gain",
+        "pts": 42.9015997424,
+        "diff": -0.03335010720000042,
+        "ok": true,
+        "wt": 4.717
+      },
+      {
+        "file": "test_15_risk_n500.in",
+        "family": "risk",
+        "pts": 34.1396076236,
+        "diff": -0.0862398335000023,
+        "ok": true,
+        "wt": 4.766
+      },
+      {
+        "file": "test_22_mixed_n340.in",
+        "family": "mixed",
+        "pts": 35.487629164,
+        "diff": 0.04471941589999773,
+        "ok": true,
+        "wt": 4.663
+      },
+      {
+        "file": "test_08_tight_budget_n350.in",
+        "family": "tight_budget",
+        "pts": 30.8095077523,
+        "diff": 0.028778650999999655,
+        "ok": true,
+        "wt": 4.691
+      },
+      {
+        "file": "test_19_dense_dag_n430.in",
+        "family": "dense_dag",
+        "pts": 29.3337175196,
+        "diff": 0.001162227100000024,
+        "ok": true,
+        "wt": 4.686
+      },
+      {
+        "file": "stress_02_sparse_n350.in",
+        "family": "sparse_path",
+        "pts": 36.7808481938,
+        "diff": 0.03205467159999387,
+        "ok": true,
+        "wt": 4.731
+      },
+      {
+        "file": "stress_08_heavytail_n500.in",
+        "family": "heavy_tail",
+        "pts": 28.974863876,
+        "diff": -0.013203988299999025,
+        "ok": true,
+        "wt": 4.747
+      }
+    ],
+    "weak1_cool3": [
+      {
+        "file": "test_03_gain_n360.in",
+        "family": "gain",
+        "pts": 42.4618839757,
+        "diff": -0.02942623170000047,
+        "ok": true,
+        "wt": 4.696
+      },
+      {
+        "file": "test_05_gain_n500.in",
+        "family": "gain",
+        "pts": 42.8501759936,
+        "diff": -0.08477385600000531,
+        "ok": true,
+        "wt": 4.799
+      },
+      {
+        "file": "test_15_risk_n500.in",
+        "family": "risk",
+        "pts": 34.1683531197,
+        "diff": -0.05749433740000143,
+        "ok": true,
+        "wt": 4.762
+      },
+      {
+        "file": "test_22_mixed_n340.in",
+        "family": "mixed",
+        "pts": 35.542127125,
+        "diff": 0.09921737690000043,
+        "ok": true,
+        "wt": 4.658
+      },
+      {
+        "file": "test_08_tight_budget_n350.in",
+        "family": "tight_budget",
+        "pts": 30.7746172875,
+        "diff": -0.006111813800000476,
+        "ok": true,
+        "wt": 4.662
+      },
+      {
+        "file": "test_19_dense_dag_n430.in",
+        "family": "dense_dag",
+        "pts": 29.3574028797,
+        "diff": 0.02484758720000002,
+        "ok": true,
+        "wt": 4.689
+      },
+      {
+        "file": "stress_02_sparse_n350.in",
+        "family": "sparse_path",
+        "pts": 36.7892805141,
+        "diff": 0.04048699189999638,
+        "ok": true,
+        "wt": 4.649
+      },
+      {
+        "file": "stress_08_heavytail_n500.in",
+        "family": "heavy_tail",
+        "pts": 29.0052302457,
+        "diff": 0.017162381400002147,
+        "ok": true,
+        "wt": 4.801
+      }
+    ],
+    "w1_c3_post_cwdp": [
+      {
+        "file": "test_03_gain_n360.in",
+        "family": "gain",
+        "pts": 42.5300181701,
+        "diff": 0.038707962700001985,
+        "ok": true,
+        "wt": 4.739
+      },
+      {
+        "file": "test_05_gain_n500.in",
+        "family": "gain",
+        "pts": 42.9804580133,
+        "diff": 0.045508163699999216,
+        "ok": true,
+        "wt": 4.738
+      },
+      {
+        "file": "test_15_risk_n500.in",
+        "family": "risk",
+        "pts": 34.1134770727,
+        "diff": -0.11237038440000191,
+        "ok": true,
+        "wt": 4.722
+      },
+      {
+        "file": "test_22_mixed_n340.in",
+        "family": "mixed",
+        "pts": 35.4255274274,
+        "diff": -0.01738232070000123,
+        "ok": true,
+        "wt": 4.654
+      },
+      {
+        "file": "test_08_tight_budget_n350.in",
+        "family": "tight_budget",
+        "pts": 30.8155338609,
+        "diff": 0.03480475960000007,
+        "ok": true,
+        "wt": 4.687
+      },
+      {
+        "file": "test_19_dense_dag_n430.in",
+        "family": "dense_dag",
+        "pts": 29.3036835384,
+        "diff": -0.02887175409999898,
+        "ok": true,
+        "wt": 4.633
+      },
+      {
+        "file": "stress_02_sparse_n350.in",
+        "family": "sparse_path",
+        "pts": 36.8451567898,
+        "diff": 0.09636326759999747,
+        "ok": true,
+        "wt": 4.751
+      },
+      {
+        "file": "stress_08_heavytail_n500.in",
+        "family": "heavy_tail",
+        "pts": 29.0096407036,
+        "diff": 0.021572839299999202,
+        "ok": true,
+        "wt": 4.688
+      }
+    ]
+  },
+  "summary": {
+    "v09_base": {
+      "sum": 280.9451630425,
+      "diff_sum": 0.0,
+      "W": 0,
+      "T": 8,
+      "L": 0,
+      "all_ok": true
+    },
+    "post_cwdp": {
+      "sum": 280.8941572568,
+      "diff_sum": -0.051005785700006356,
+      "W": 4,
+      "T": 0,
+      "L": 4,
+      "all_ok": true
+    },
+    "weak1_cool3": {
+      "sum": 280.949071141,
+      "diff_sum": 0.003908098499991297,
+      "W": 4,
+      "T": 0,
+      "L": 4,
+      "all_ok": true
+    },
+    "w1_c3_post_cwdp": {
+      "sum": 281.0234955762,
+      "diff_sum": 0.07833253369999582,
+      "W": 5,
+      "T": 0,
+      "L": 3,
+      "all_ok": true
+    }
+  }
+}

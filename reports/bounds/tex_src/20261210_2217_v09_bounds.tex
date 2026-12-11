@@ -1,0 +1,66 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,longtable,array}
+\usepackage{graphicx,xcolor,hyperref}
+\newtheorem{theorem}{Định lý}
+\title{\textbf{Báo cáo Trần Lý Thuyết \& Chẩn Đoán Thuật Toán (CF 2291A)}}
+\author{ICPC Huawei 2026 — Mode: \texttt{full} | Phiên bản: \texttt{v09}}
+\date{2026-12-10 22:17}
+\begin{document}
+\maketitle
+\section*{Tóm tắt điều hành (Executive Summary)}
+\begin{itemize}
+  \item \textbf{Tổng số test đánh giá:} 2 samples + 25 generated tests.
+  \item \textbf{Trần lý thuyết chặt $\mathrm{UB}_{\mathrm{tight}}$ (25 test):} Tổng = 963.54 / 2500 (TB = 38.5417).
+  \item \textbf{Quy đổi ước lượng thang 23 test Codeforces:} Trần $\le$ 886.46 / 2300.
+  \item \textbf{Điểm thực tế Solver (v09):} Tổng = 884.58 / 2500 (TB = 35.3831, đạt \textbf{91.83\%} trần; quy đổi 23 test $\approx$ 813.81 / 2300).
+\end{itemize}
+\section{Cơ sở toán học \& Chứng minh ngưỡng trần}
+\begin{theorem}[Cận dưới chặt của chi phí $C_{\mathrm{LB}}$]
+Với mọi hoán vị hợp lệ $\pi$, khai triển $Cost(\pi) = C_{\mathrm{const}} + \sum_{1 \le h < k \le N} O_{\pi_h} p_{\pi_k}^{\mathrm{in}}$ cho:
+$$Cost(\pi) \ge C_{\mathrm{LB}} = C_{\mathrm{const}} + \sum_{\text{ép } u \prec v} O_u p_v^{\mathrm{in}} + \sum_{\text{tự do } \{u,v\}} \min(O_u p_v^{\mathrm{in}}, O_v p_u^{\mathrm{in}}).$$
+\end{theorem}
+\begin{theorem}[Trần nhanh $\mathrm{UB}_1$ và Trần gán tách rời $\mathrm{UB}_2$]
+Trên tập cung chuyển tiếp hợp lệ $\mathcal{A}_0$ (có đỉnh giả $0$ nối với $l_j=1$ và $r_i=N$), nghiệm bài toán gán tuyến tính cho $G(\pi) \le G_{\mathrm{UB}}^{\mathrm{AP}} \le G_{\mathrm{UB}}^{(1)}$ và $E(\pi) \ge E_{\mathrm{LB}}^{\mathrm{AP}} \ge E_{\mathrm{LB}}^{(1)}$, suy ra $Points(\pi) \le \mathrm{UB}_2 \le \mathrm{UB}_1 \le 100$.
+\end{theorem}
+\begin{theorem}[Trần gộp chặt 3 mục tiêu $\mathrm{UB}_3$]
+Với mọi $x_0 > 0$, bất đẳng thức tiếp tuyến $\ln(Q+G) \le \ln(x_0) - 1 + \frac{Q+G}{x_0}$ và tính đôi một phân biệt của $N-1$ cặp liên tiếp cho $Cost(\pi) \ge C_{\mathrm{LB}} + \sum_{k=1}^{N-1} \Delta c(\pi_k, \pi_{k+1})$. Giải bài toán gán cực đại trên $W(i,j)=\frac{S_{i,j}}{x_0}-0.002 R_{i,j}-\frac{\Delta c(i,j)}{B}$ thu $M(x_0)$ và tối ưu theo $t=1/x_0$ (hàm lồi chặt theo $t$) cho $\mathrm{UB}_{\mathrm{tight}}=\min(\mathrm{UB}_2, \min_{x_0}\mathrm{UB}_3(x_0))$.
+\end{theorem}
+\begin{theorem}[Phân rã khoảng trống điểm Log-Gap]
+$$\ln\frac{\mathrm{UB}_2}{Points(\pi)} = \ln\frac{Q + G_{\mathrm{UB}}^{\mathrm{AP}}}{Q + G(\pi)} + \frac{Cost(\pi) - C_{\mathrm{LB}}}{B} + 0.002\big(E(\pi) - E_{\mathrm{LB}}^{\mathrm{AP}}\big).$$
+\end{theorem}
+\section{Kết quả tổng hợp theo nhóm và từng test}
+\begin{longtable}{lrrrrrr}
+\toprule
+Nhóm test & Số test & $C_{\mathrm{LB}}/B$ & $\mathrm{UB}_1$ & $\mathrm{UB}_2$ & $\mathrm{UB}_{\mathrm{tight}}$ & Subtours \\
+\midrule
+Samples & 2 & 0.835 & 23.24 & 23.24 & 22.04 & 0.0 \\
+Gain-dominated & 5 & 0.718 & 48.80 & 48.80 & 48.04 & 5.6 \\
+Tight Budget & 5 & 0.983 & 34.62 & 34.33 & 30.40 & 9.0 \\
+Risk-dominated & 5 & 0.773 & 45.80 & 45.61 & 42.39 & 2.6 \\
+Dense DAG / Tight Int. & 5 & 0.889 & 38.49 & 37.44 & 34.81 & 22.0 \\
+Mixed / All-Factors & 5 & 0.864 & 39.65 & 39.36 & 37.07 & 12.0 \\
+\bottomrule
+\end{longtable}
+\section{Phân tích trực quan}
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.95\textwidth]{C:/Users/THINKPAD/Desktop/ICPC Huawei 2026/reports/bounds/figures/20261210_2217_v09_bounds_fig1_bounds.png}
+\caption{So sánh các tầng trần lý thuyết theo nhóm test.}
+\end{figure}
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.95\textwidth]{C:/Users/THINKPAD/Desktop/ICPC Huawei 2026/reports/bounds/figures/20261210_2217_v09_bounds_fig2_diagnosis.png}
+\caption{Phân tích nguồn mất điểm Log-Gap / đặc trưng ngân sách và cắt cung.}
+\end{figure}
+\section{Chẩn đoán \& Khuyến nghị cho vòng nghiên cứu tiếp theo}
+\begin{itemize}
+  \item \textbf{Kết luận chiến lược tổng thể:} Đạt 35.38 / 38.54 (91.8\% trần; quy đổi 23 test CF \textasciitilde{} 813.8 / 886.5). $\Rightarrow$ Mức đạt trần khá (80–92\%): vẫn còn dư địa rõ rệt từ toán tử cấp khối (Or-opt / Block Shift) và tối ưu cục bộ cửa sổ (Window DP).
+  \item \textbf{Risk-dominated:} Đạt 90.8\% trần (dư địa +3.85 đ). Nguồn mất chính: Rủi ro (E) (38\% Log-Gap). $\Rightarrow$ Cân bằng trọng số rủi ro -0.002*R trong khởi tạo \& thêm 2-opt/Or-opt né các cung R[i][j] độc hại.
+  \item \textbf{Mixed / All-Factors:} Đạt 91.1\% trần (dư địa +3.27 đ). Nguồn mất chính: Gain (G) (48\% Log-Gap). $\Rightarrow$ Bổ sung Block Shift (Or-opt L=2..4) \& Small-Window DP để ghép và dịch chuyển nguyên chuỗi S[i][j] lớn mà không làm vỡ chuỗi.
+  \item \textbf{Dense DAG / Tight Int.:} Đạt 91.6\% trần (dư địa +2.89 đ). Nguồn mất chính: Gain (G) (55\% Log-Gap). $\Rightarrow$ Bổ sung Block Shift (Or-opt L=2..4) \& Small-Window DP để ghép và dịch chuyển nguyên chuỗi S[i][j] lớn mà không làm vỡ chuỗi.
+  \item \textbf{Gain-dominated:} Đạt 92.3\% trần (dư địa +3.67 đ). Nguồn mất chính: Chi phí (Cost) (37\% Log-Gap). $\Rightarrow$ Thêm nước đi General Swap \& tối ưu định hướng theo tỷ số Smith O\_i/p\_in\_i để hạ Cost/B.
+  \item \textbf{Tight Budget:} Đạt 93.2\% trần (dư địa +2.11 đ). Nguồn mất chính: Rủi ro (E) (50\% Log-Gap). $\Rightarrow$ Cân bằng trọng số rủi ro -0.002*R trong khởi tạo \& thêm 2-opt/Or-opt né các cung R[i][j] độc hại.
+\end{itemize}
+\end{document}

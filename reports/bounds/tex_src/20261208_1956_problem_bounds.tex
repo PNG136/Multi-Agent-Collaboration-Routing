@@ -1,0 +1,63 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{DejaVu Sans}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,longtable,array}
+\usepackage{graphicx,xcolor,hyperref}
+\newtheorem{theorem}{Định lý}
+\title{\textbf{Báo cáo Trần Lý Thuyết \& Chẩn Đoán Thuật Toán (CF 2291A)}}
+\author{ICPC Huawei 2026 — Mode: \texttt{problem} | Phiên bản: \texttt{problem\_only}}
+\date{2026-12-08 19:56}
+\begin{document}
+\maketitle
+\section*{Tóm tắt điều hành (Executive Summary)}
+\begin{itemize}
+  \item \textbf{Tổng số test đánh giá:} 2 samples + 25 generated tests.
+  \item \textbf{Trần lý thuyết chặt $\mathrm{UB}_{\mathrm{tight}}$ (25 test):} Tổng = 935.84 / 2500 (TB = 37.4335).
+  \item \textbf{Quy đổi ước lượng thang 23 test Codeforces:} Trần $\le$ 860.97 / 2300.
+\end{itemize}
+\section{Cơ sở toán học \& Chứng minh ngưỡng trần}
+\begin{theorem}[Cận dưới chặt của chi phí $C_{\mathrm{LB}}$]
+Với mọi hoán vị hợp lệ $\pi$, khai triển $Cost(\pi) = C_{\mathrm{const}} + \sum_{1 \le h < k \le N} O_{\pi_h} p_{\pi_k}^{\mathrm{in}}$ cho:
+$$Cost(\pi) \ge C_{\mathrm{LB}} = C_{\mathrm{const}} + \sum_{\text{ép } u \prec v} O_u p_v^{\mathrm{in}} + \sum_{\text{tự do } \{u,v\}} \min(O_u p_v^{\mathrm{in}}, O_v p_u^{\mathrm{in}}).$$
+\end{theorem}
+\begin{theorem}[Trần nhanh $\mathrm{UB}_1$ và Trần gán tách rời $\mathrm{UB}_2$]
+Trên tập cung chuyển tiếp hợp lệ $\mathcal{A}_0$ (có đỉnh giả $0$ nối với $l_j=1$ và $r_i=N$), nghiệm bài toán gán tuyến tính cho $G(\pi) \le G_{\mathrm{UB}}^{\mathrm{AP}} \le G_{\mathrm{UB}}^{(1)}$ và $E(\pi) \ge E_{\mathrm{LB}}^{\mathrm{AP}} \ge E_{\mathrm{LB}}^{(1)}$, suy ra $Points(\pi) \le \mathrm{UB}_2 \le \mathrm{UB}_1 \le 100$.
+\end{theorem}
+\begin{theorem}[Trần gộp chặt 3 mục tiêu $\mathrm{UB}_3$]
+Với mọi $x_0 > 0$, bất đẳng thức tiếp tuyến $\ln(Q+G) \le \ln(x_0) - 1 + \frac{Q+G}{x_0}$ và tính đôi một phân biệt của $N-1$ cặp liên tiếp cho $Cost(\pi) \ge C_{\mathrm{LB}} + \sum_{k=1}^{N-1} \Delta c(\pi_k, \pi_{k+1})$. Giải bài toán gán cực đại trên $W(i,j)=\frac{S_{i,j}}{x_0}-0.002 R_{i,j}-\frac{\Delta c(i,j)}{B}$ thu $M(x_0)$ và tối ưu theo $t=1/x_0$ (hàm lồi chặt theo $t$) cho $\mathrm{UB}_{\mathrm{tight}}=\min(\mathrm{UB}_2, \min_{x_0}\mathrm{UB}_3(x_0))$.
+\end{theorem}
+\begin{theorem}[Phân rã khoảng trống điểm Log-Gap]
+$$\ln\frac{\mathrm{UB}_2}{Points(\pi)} = \ln\frac{Q + G_{\mathrm{UB}}^{\mathrm{AP}}}{Q + G(\pi)} + \frac{Cost(\pi) - C_{\mathrm{LB}}}{B} + 0.002\big(E(\pi) - E_{\mathrm{LB}}^{\mathrm{AP}}\big).$$
+\end{theorem}
+\section{Kết quả tổng hợp theo nhóm và từng test}
+\begin{longtable}{lrrrrrr}
+\toprule
+Nhóm test & Số test & $C_{\mathrm{LB}}/B$ & $\mathrm{UB}_1$ & $\mathrm{UB}_2$ & $\mathrm{UB}_{\mathrm{tight}}$ & Subtours \\
+\midrule
+Samples & 2 & 0.835 & 23.24 & 23.24 & 22.04 & 0.0 \\
+Gain-dominated & 5 & 0.244 & 70.78 & 67.25 & 64.25 & 4.4 \\
+Tight Budget & 5 & 0.984 & 31.37 & 29.47 & 26.35 & 4.2 \\
+Risk-dominated & 5 & 0.468 & 57.66 & 55.62 & 51.62 & 4.0 \\
+Dense DAG / Tight Int. & 5 & 0.860 & 21.48 & 20.82 & 19.79 & 12.4 \\
+Mixed / All-Factors & 5 & 0.882 & 29.44 & 27.99 & 25.15 & 9.0 \\
+\bottomrule
+\end{longtable}
+\section{Phân tích trực quan}
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.95\textwidth]{C:/Users/THINKPAD/Desktop/ICPC Huawei 2026/reports/bounds/figures/20261208_1956_problem_bounds_fig1_bounds.png}
+\caption{So sánh các tầng trần lý thuyết theo nhóm test.}
+\end{figure}
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.95\textwidth]{C:/Users/THINKPAD/Desktop/ICPC Huawei 2026/reports/bounds/figures/20261208_1956_problem_bounds_fig2_diagnosis.png}
+\caption{Phân tích nguồn mất điểm Log-Gap / đặc trưng ngân sách và cắt cung.}
+\end{figure}
+\section{Chẩn đoán \& Khuyến nghị cho vòng nghiên cứu tiếp theo}
+\begin{itemize}
+  \item \textbf{Ngân sách (Tight Budget):} C\_LB/B trung bình = 98.4\%, trần UB\_tight = 26.35. $\Rightarrow$ Bắt buộc khởi tạo theo Smith's Rule (O\_i / p\_in\_i) + bộ lọc Hall Deadline và Feasibility Repair bảo toàn DAG.
+  \item \textbf{Dư địa điểm cao nhất (Gain-dominated):} UB\_tight TB = 64.25 (chênh UB2 -> UB3: 3.00). $\Rightarrow$ Tối ưu mạnh cấu trúc chuỗi S[i][j] (giống ATSP) bằng Block Shift (Or-opt) và Ruin-Recreate / Small-Window DP.
+  \item \textbf{Không gian ràng buộc (Dense DAG / Tight Int.):} Tiền xử lý cắt bỏ 96.8\% cung chuyển tiếp; subtours TB = 12.4. $\Rightarrow$ Tận dụng Domain Propagation [l\_i, r\_i] để giới hạn miền sinh nước đi và thêm General Swap để vượt điểm cố định (l\_i = r\_i).
+  \item \textbf{Độ chặt của trần lý thuyết:} UB\_tight giảm 4.71 điểm so với UB1; quy đổi 23 test CF <= 861.0/2300. $\Rightarrow$ Dùng UB\_tight làm thước đo chuẩn hóa công bằng giữa các nhóm test khi đánh giá các phiên bản v01 -> vXX.
+\end{itemize}
+\end{document}

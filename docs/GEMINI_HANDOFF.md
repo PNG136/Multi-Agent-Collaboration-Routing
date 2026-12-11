@@ -41,11 +41,16 @@
   - `GLS` (chậm 10,000×); `Parallel Tempering 4-replica` (tỷ lệ swap `0.05%–0.18%`); `M3_cyclic` 3-cycle sawtooth reheat (`-0.3438`, 1W/3L).
   - `KS-AP Cycle-Patching` raw (chỉ thắng `+0.2318` đạt `99.98% UB3` trên ATSP thuần $\rho_B = 0$, sập `-2.40` khi $\rho_B = 0.333$).
 
-## 4. Kết quả vừa xác nhận (Vòng M1–M3) & Điểm mở Kế tiếp
-- **Chứng minh Thế giới 1 trên `STD_25`:** `M3a probe_n64` (`UB3 = 43.9591`) khóa cứng tại **`42.0975`** qua 20× High-T (`30s`, max `42.0840`, `0/20 >= 42.10`), `Corridor W=2048` (`42.0975`) và `M2b` (`42.0975`) $\implies$ `BKS 240s` thực sự sát cực trị toàn cục trên `STD_25`. (`M3_smooth`: `+0.1231`, 2W/2L, tín hiệu nhẹ.)
-- **Đột phá đã xác nhận — `M2` (Fast Block-Sum `C1_dual` Beam) & `M1` (Warm-Start Corridor Beam):**
-  - `M2a W=2048` (0 SA, `1.91s`, tái dùng `up/vp` 0 extra AP, CPU-clock) đạt **`29.8756`** trên `t20_dense_dag_n500` (`+0.2305` vs `v12`, **phá `BKS 240s = 29.8655`**); trên `t24_mixed`, thuần `M2a W=2048` (`1.61s`) đạt `34.0183` (> `v12` 4.65s).
-  - `M2b` Hybrid (`4.65s`) thắng `v12` **4/5 test (`+0.2876`)** (`probe_n64 +0.027`, `t15 +0.126`, `t24 +0.097`, `t20 +0.177`), chỉ thua `t05_gain (-0.139)` do cố định `W = 1024, Ts = 0.20` trên đồ thị quá lỏng.
-  - `M1` (`R18_W1024`) **phá `BKS 240s` trên 3/4 test `STD_N500`** (`t15 +0.0173`, `t24 +0.0101`, `t20 +0.0108`) và cộng `+0.1990` trên `v12` (riêng `t20_dense +0.0980`).
-- **Ưu tiên #1 (`v14`):** Tích hợp **Adaptive Fast Block-Sum `C1_dual` Beam (`M2`) + Warm-Start Corridor Beam (`M1`)** vào `src/solver.hpp` (gỡ `selective_eject25` `-2.47 KB` để giữ `<= 59.5 KB`, dùng CPU-clock `elap()`, chia 3 chế độ `W / cap / Ts` theo `is_dense`, `avg_w`, `rho_B` để ăn trọn `dense / mixed / risk` mà không hụt `gain`), kiểm chuẩn 51 test rồi nộp CF.
-- **Ưu tiên #2 (`v15`):** Nếu `v14` vẫn còn khoảng cách lớn tới `914`, thử **Infeasible SA phạt mềm `DAG + [L, R] + Cost`** (giả thuyết cho cú nhảy `+8.93 pts` của Top-1) và kiểm tra các chế độ biên của `CF_25` (như tự kích hoạt `KS-AP` khi $\rho_B \to 0$).
+## 4. Kết quả vừa xác nhận (`v14`) & Điểm mở Kế tiếp (`v15`)
+- **Kết quả `v14` (Adaptive Fast Block-Sum `C1_dual` Beam + Warm-Start Corridor Beam, gỡ `selective_eject25`) — `NO-GO`:**
+  - **CF_25:** **896.301** (25/25 OK, `4578–4687 ms`, Peak RAM `23 MB`) — kém kỷ lục `v12` (**896.377**) đúng **`-0.076 pts`** (lưu ý: log chuẩn `896.377` đã được sửa lại đúng trong `reports/cf_logs/sub_v12_896.377.txt`).
+  - **Phân rã thật (`v14` vs `v12 = 896.377`):**
+    - Chế độ 1 (`W=2048`, 7 test): **`-0.013`** (hòa vốn; thắng `#12 +0.087`, `#3 +0.074`, `#5 +0.038`; tụt `#18 -0.197`).
+    - Chế độ 2a (`W=1024, N<380`, 5 test): **`+0.597`** (tín hiệu dương rõ nhất: `#16 +0.248`, `#21 +0.197`, `#8 +0.136`).
+    - Chế độ 2b (`W=768, N>=380`, 5 test): **`-0.083`** (`#15 -0.259`).
+    - Chế độ 3 (`W=384`, 8 test lỏng): **`-0.578`** (thủ phạm kéo tụt tổng điểm: `#14 -0.209`, `#2 -0.119`, `#4 -0.087` do tốn ~220 ms Beam + mất `selective_eject25` trên đồ thị lỏng).
+  - **Kết luận:** Nhánh *Beam + Feasible SA + Corridor* đã bão hòa quanh `896–897.5` (không đầu tư thêm vòng riêng cho `v14b`; chỉ giữ bài học `Fast C1_dual Beam W=1024` cho `N<380` để gộp sau khi có lõi mới).
+- **Ưu tiên #1 (`v15`):** Thiết kế & kiểm chứng **Infeasible SA phạt mềm đồng thời `DAG + [L, R] + Cost`** để phá khóa cứng `feas_rot / feas_swp`, cho phép SA "đào hầm" qua các rào chắn tính khả thi:
+  - Bắt buộc cập nhật gia số $O(L)$ bằng bitset cạnh trực tiếp `adj_out / adj_in` (`popcount`) cho $\Delta v_{\text{dag}}$ và dịch chuyển đoạn cho $\Delta v_{\text{iv}}$ (giữ thông lượng cao, tránh bẫy chậm kiểu GLS).
+  - Phạt thích nghi Strategic Oscillation ($\lambda_{\text{dag}}, \lambda_{\text{iv}}, \lambda_B$); chỉ cập nhật `best` khi `v_dag == 0 && v_iv == 0 && cost <= B`.
+  - Bộ test sàng lọc nhanh bắt buộc gồm các test DAG nút thắt (`ext_07_bottleneck_dag`, `ext_03_sym_dag`, `stress_04_sparse`, `t20_dense_dag`, `t24_mixed`, `t15_risk`, `t10_tight`).
